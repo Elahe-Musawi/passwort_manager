@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+
+# Persönliche Daten niemals committen
+tresor.bin
+tresor.salt
+meine_passwoerter.txt
